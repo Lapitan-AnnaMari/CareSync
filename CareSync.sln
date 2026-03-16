@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareSync", "CareSync\CareSync.csproj", "{3BA28802-76B4-4DE0-AD3D-5B22E345F6D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3BA28802-76B4-4DE0-AD3D-5B22E345F6D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BA28802-76B4-4DE0-AD3D-5B22E345F6D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BA28802-76B4-4DE0-AD3D-5B22E345F6D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BA28802-76B4-4DE0-AD3D-5B22E345F6D5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E8FBF0B-6EA2-4FC7-AF98-18E1FC549037}
+	EndGlobalSection
+EndGlobal
